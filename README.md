@@ -9,7 +9,7 @@ Concluí o ensino médio integrado ao curso técnico em Informática para Intern
 - **[Portfólio](https://broken157.github.io/demonstracoes-projetos/portfolio/)** — projetos, demonstrações interativas e links para os repositórios.
 - **[Locação de Eventos](https://github.com/Broken157/Projetos-Escolares/tree/main/LocacaoEvento-SpringBoot/LocacaoEvento)** — projeto acadêmico com Java e Spring Boot para simular o processo de locação.
 - **[Palco](https://github.com/Broken157/projetoPJI)** — projeto em equipe. Minha contribuição principal foi no backend, nas integrações e na criação de requisitos; também participei do design no Figma e da documentação.
-- **[Personal AI Infrastructure](https://github.com/Broken157/Personal-AI-Infrastructure)** — projeto pessoal para explorar sistemas de agentes, ferramentas e fluxos de automação.
+- **[Personal AI Infrastructure](https://github.com/Broken157/demonstracoes-projetos/tree/main/pai)** — projeto pessoal para explorar sistemas de agentes, ferramentas e fluxos de automação.
 
 ## Interesses
 

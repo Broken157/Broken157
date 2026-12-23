@@ -2,13 +2,13 @@
 
 Desenvolvedor de software em início de carreira, com foco em **backend, APIs, integrações e automação com IA**.
 
-Concluí o ensino médio integrado ao curso técnico em Informática para Internet no IFSP — Campus São Miguel Paulista. Estou buscando minha primeira oportunidade profissional em tecnologia.
+Concluí as atividades acadêmicas do ensino médio integrado ao curso técnico em Informática para Internet no IFSP — Campus São Miguel Paulista. A confirmação formal da conclusão ainda está pendente. Estou buscando minha primeira oportunidade profissional em tecnologia.
 
 ## Projetos em destaque
 
 - **[Portfólio](https://broken157.github.io/demonstracoes-projetos/portfolio/)** — projetos, demonstrações interativas e links para os repositórios.
 - **[Locação de Eventos](https://github.com/Broken157/Projetos-Escolares/tree/main/LocacaoEvento-SpringBoot/LocacaoEvento)** — projeto acadêmico com Java e Spring Boot para simular o processo de locação.
-- **[Palco](https://github.com/Broken157/projetoPJI)** — projeto em equipe. Minha contribuição principal foi no backend, nas integrações e na criação de requisitos; também participei do design no Figma e da documentação.
+- **[Palco](https://github.com/Broken157/palco-demo)** — projeto em equipe. Minha contribuição principal foi no backend, nas integrações e na criação de requisitos; também participei do design no Figma e da documentação.
 - **[Personal AI Infrastructure](https://github.com/Broken157/demonstracoes-projetos/tree/main/pai)** — projeto pessoal para explorar sistemas de agentes, ferramentas e fluxos de automação.
 
 ## Interesses
